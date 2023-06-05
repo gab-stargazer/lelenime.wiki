@@ -1,3 +1,6 @@
+# 2.1.0
+Added filter into Exploration Page
+
 # 2.0.1
 Bug fix on Exploration Page, specifically anime is getting refreshed after navigating back from the detail screen
 
